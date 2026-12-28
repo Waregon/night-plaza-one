@@ -1,0 +1,263 @@
+{
+  "start_menu": {
+    "about": "",
+    "ratings": "",
+    "play_history": "",
+    "support_us": "",
+    "my_favorites": "",
+    "my_profile": "",
+    "settings": ""
+  },
+  "win": {
+    "artwork": {
+      "title": ""
+    },
+    "settings": {
+      "tab_background": "",
+      "tab_appearance": "",
+      "tab_audio": "",
+      "tab_language": "",
+      "btn_random": "Náhodné",
+      "bottom": "Dole",
+      "author": "Autor",
+      "appearance": "Nastavení Vzhledu",
+      "player": "",
+      "player_compact": "",
+      "player_cover": "",
+      "source": "Zdroj",
+      "taskbar": "Hlavní Lišta",
+      "theme": "Téma",
+      "title": "Nastavení Aplikace",
+      "top": "Nahoře",
+      "audio_quality": "Kvalita Zvuku",
+      "audio_quality_standard": "",
+      "audio_quality_low": "",
+      "audio_format": "",
+      "audio_format_hls": "",
+      "audio_format_mp3": "",
+      "audio_visualization": "",
+      "audio_visualization_enable": "",
+      "audio_restart_note": "",
+      "bg_mode": "",
+      "bg_mode_animation": "",
+      "bg_mode_image": "",
+      "bg_mode_color": "",
+      "bg_display": "",
+      "bg_display_tile": "",
+      "bg_display_stretch": "",
+      "let_us_know": "",
+      "quality_changed": "Kvalita zvuku byla změněna. Prosím restartujte přehrávání."
+    },
+    "about": {
+      "btn_news": "Novinky",
+      "privacy_policy": "",
+      "tab_apps": "",
+      "tab_credits": "",
+      "tab_streams": "",
+      "playlists": "",
+      "title": "",
+      "version": "",
+      "contact_info": "",
+      "submissions": "",
+      "mobile_apps": "",
+      "streams": "",
+      "welcome": "",
+      "submission_form": "",
+      "credits": {
+        "created_by": "",
+        "music_backgrounds": "",
+        "content_by": ""
+      }
+    },
+    "history": {
+      "showing_history": "",
+      "title": ""
+    },
+    "player": {
+      "btn_stop": "",
+      "listeners": "",
+      "user": "",
+      "volume": "",
+      "volume_muted": "",
+      "welcome": "",
+      "btn_play": ""
+    },
+    "ratings": {
+      "btn_monthly": "",
+      "btn_overtime": "",
+      "btn_weekly": "",
+      "title": ""
+    },
+    "settings_language": {
+      "select": "",
+      "want_to_help": "",
+      "crowdin_project": "",
+      "translation_author_name": "",
+      "translation_author_link": "",
+      "translation_by": ""
+    },
+    "song": {
+      "album": "",
+      "artist": "",
+      "btn_play_preview": "",
+      "btn_stop": "",
+      "song_title": "",
+      "title": "",
+      "first_played": ""
+    },
+    "support": {
+      "title": "",
+      "thanks": "",
+      "description": "",
+      "select_platform": ""
+    },
+    "user": {
+      "btn_logout": "",
+      "title": "",
+      "registered": "Registrován {date}",
+      "statistics": "",
+      "likes": "",
+      "favorites": "",
+      "account": ""
+    },
+    "user_favorites": {
+      "remove": "",
+      "title": "",
+      "list_empty": ""
+    },
+    "user_login": {
+      "btn_register": "",
+      "btn_reset": "",
+      "btn_sign_in": "",
+      "remember_me": "",
+      "title": "",
+      "type_username": "",
+      "btn_forgot_password": ""
+    },
+    "news": {
+      "title": "",
+      "btn_next": "",
+      "btn_prev": "",
+      "show_on_new": "",
+      "counter": ""
+    },
+    "user_password": {
+      "title": ""
+    },
+    "user_register": {
+      "btn_register": "",
+      "please_fill": "",
+      "success": "",
+      "title": "",
+      "welcome": "",
+      "user_information": ""
+    },
+    "user_reset": {
+      "title": "",
+      "instruction": ""
+    },
+    "player_timer": {
+      "title": "",
+      "start": "",
+      "timer_set": "",
+      "info": "",
+      "alert": "",
+      "stop": ""
+    },
+    "user_profile_edit": {
+      "tab_profile": "",
+      "current_password": "",
+      "password_hint": "",
+      "password_notice": "",
+      "delete_notice": "",
+      "settings_title": ""
+    },
+    "user_profile_delete": {
+      "title": "",
+      "understand": "",
+      "warn1": "",
+      "warn2": "",
+      "warn3": "",
+      "warn4": "",
+      "warn5": ""
+    },
+    "user_favorites_export": {
+      "btn_export": "",
+      "title": "",
+      "description": "",
+      "success": "",
+      "error": "",
+      "btn_download": ""
+    },
+    "loading": {
+      "title": "",
+      "status": ""
+    }
+  },
+  "buttons": {
+    "apply": "",
+    "cancel": "",
+    "ok": "",
+    "change": "",
+    "close": "",
+    "save": "",
+    "retry": ""
+  },
+  "errors": {
+    "error": "",
+    "user_fetch": "",
+    "server": "",
+    "enter_user_pass": "",
+    "fields": {
+      "email_email": "",
+      "email_required": "",
+      "username_min": "",
+      "username_max": "",
+      "password_match": "",
+      "email_unique": "",
+      "username_required": "",
+      "password_required": "",
+      "current_password_invalid": "",
+      "captcha_invalid": "",
+      "password_min": "",
+      "current_password_required": "",
+      "username_unique": "",
+      "username_alphadash": "",
+      "delete_confirm_required": ""
+    },
+    "network_fail": "",
+    "invalid_user_password": "",
+    "user_not_found": "",
+    "song_not_found": "",
+    "please_sign": "",
+    "reset_link_invalid": "",
+    "captcha_load": ""
+  },
+  "fields": {
+    "current_password": "",
+    "new_password": "",
+    "password": "",
+    "repeat_password": "",
+    "username": "",
+    "email": "",
+    "user_details": "",
+    "security_check": ""
+  },
+  "loading": "",
+  "messages": {
+    "auth_success": "",
+    "nice": "",
+    "password_changed": "",
+    "reset_success": "",
+    "success": "",
+    "saved": "",
+    "reaction_tip": "",
+    "profile_updated": "",
+    "profile_deleted": ""
+  },
+  "pagination": {
+    "pages": "",
+    "songs": ""
+  },
+  "name": ""
+}

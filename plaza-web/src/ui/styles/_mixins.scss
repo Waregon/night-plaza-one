@@ -1,0 +1,60 @@
+@import 'variables';
+
+@mixin font {
+  font-size: $font-size;
+  font-family: $font-family;
+  color: var(--color);
+}
+
+@mixin pixelated {
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+}
+
+@mixin d3-line($tl, $rb) {
+  border: 0;
+  box-shadow:
+    inset calc(-1 * var(--ui-px, 1px)) calc(-1 * var(--ui-px, 1px)) 0 0 $rb,
+    inset var(--ui-px, 1px) var(--ui-px, 1px) 0 0 $tl;
+}
+
+@mixin d3-box($outer-tl, $outer-rb, $inner-tl, $inner-rb) {
+  border: 0;
+  box-shadow:
+    inset calc(-1 * var(--ui-px, 1px)) calc(-1 * var(--ui-px, 1px)) 0 0 $outer-rb,
+    inset var(--ui-px, 1px) var(--ui-px, 1px) 0 0 $outer-tl,
+    inset calc(-2 * var(--ui-px, 1px)) calc(-2 * var(--ui-px, 1px)) 0 0 $inner-rb,
+    inset calc(2 * var(--ui-px, 1px)) calc(2 * var(--ui-px, 1px)) 0 0 $inner-tl;
+}
+
+@mixin d3-object() {
+  @include d3-box(
+    var(--button-border-left),
+    var(--button-border-right),
+    var(--button-shadow-light),
+    var(--button-shadow-dark)
+  );
+  background-color: var(--button-bg);
+}
+
+@mixin d3-window() {
+  @include d3-box(
+    var(--window-border-left),
+    var(--window-border-right),
+    var(--window-shadow-light),
+    var(--window-shadow-dark)
+  );
+  background-color: var(--button-bg);
+}
+
+@mixin d3-content() {
+  @include d3-box(
+    var(--forms-border-left),
+    var(--forms-border-right),
+    var(--forms-shadow-dark),
+    var(--forms-shadow-light)
+  );
+  background-color: var(--input-bg);
+}
+

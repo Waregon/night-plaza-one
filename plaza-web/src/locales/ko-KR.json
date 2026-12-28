@@ -1,0 +1,265 @@
+{
+  "start_menu": {
+    "about": "정보",
+    "ratings": "인기 순위",
+    "play_history": "재생 기록",
+    "support_us": "후원하기",
+    "my_favorites": "내 즐겨찾기",
+    "my_profile": "내 프로필",
+    "settings": "설정"
+  },
+  "win": {
+    "artwork": {
+      "title": "커버 이미지"
+    },
+    "settings": {
+      "tab_background": "배경",
+      "tab_appearance": "모양",
+      "tab_audio": "오디오",
+      "tab_language": "언어",
+      "btn_random": "무작위",
+      "bottom": "아래쪽",
+      "author": "작가",
+      "appearance": "모양 설정",
+      "player": "플레이어 설정",
+      "player_compact": "컴팩트 모드",
+      "player_cover": "커버 이미지 표시",
+      "source": "출처",
+      "taskbar": "작업 표시줄",
+      "theme": "테마",
+      "title": "응용 프로그램 설정",
+      "top": "위쪽",
+      "audio_quality": "오디오 품질",
+      "audio_quality_standard": "표준",
+      "audio_quality_low": "낮음 (대역폭 절약)",
+      "audio_format": "스트림 형식",
+      "audio_format_hls": "HLS (권장)",
+      "audio_format_mp3": "MP3 (직접 스트림)",
+      "audio_visualization": "시각화",
+      "audio_visualization_enable": "시각화 사용",
+      "audio_restart_note": "오디오 변경 사항은 재생을 다시 시작해야 적용됩니다.",
+      "bg_mode": "모드",
+      "bg_mode_animation": "애니메이션",
+      "bg_mode_image": "배경 무늬",
+      "bg_mode_color": "단색",
+      "bg_display": "표시",
+      "bg_display_tile": "바둑판식 배열",
+      "bg_display_stretch": "늘이기",
+      "let_us_know": "알려 주세요!",
+      "quality_changed": "오디오 품질이 변경되었습니다. 재생을 다시 시작해 주세요."
+    },
+    "about": {
+      "btn_news": "새 소식",
+      "privacy_policy": "개인정보 처리방침",
+      "tab_apps": "앱",
+      "tab_credits": "제작진",
+      "tab_streams": "스트림",
+      "playlists": "재생 목록",
+      "title": "정보",
+      "version": "버전",
+      "contact_info": "연락처",
+      "submissions": "곡 신청",
+      "mobile_apps": "Android와 iOS용 공식 앱이 있습니다. 지금 다운로드하고 모바일에서도 음악을 들어 보세요.",
+      "streams": "스트림",
+      "welcome": "24/7로 방송하는 온라인 베이퍼웨이브 및 퓨처 펑크 라디오에 오신 것을 환영합니다.",
+      "submission_form": "방송할 음악을 제출하고 싶으신가요? 이 양식을 이용해 주세요:",
+      "credits": {
+        "created_by": "{nightwave_plaza} 웹사이트와 앱은 {author}가 제작하고 관리합니다.",
+        "music_backgrounds": "모든 음악과 배경 이미지에 대한 권리는 각각의 저작자에게 있습니다.",
+        "content_by": "음악 콘텐츠는 아티스트와 음반사가 제공합니다. 저작권 관련 문의가 있으시면 {email}으로 이메일을 보내 주세요."
+      }
+    },
+    "history": {
+      "showing_history": "표시 기간: {from} — {to}",
+      "title": "재생 기록"
+    },
+    "player": {
+      "btn_stop": "정지",
+      "listeners": "청취자: {listeners}",
+      "user": "사용자: {user}",
+      "volume": "음량: {volume}%",
+      "volume_muted": "음량: 음소거",
+      "welcome": "다시 오신 것을 환영합니다!",
+      "btn_play": "재생"
+    },
+    "ratings": {
+      "btn_monthly": "월간",
+      "btn_overtime": "전체 기간",
+      "btn_weekly": "주간",
+      "title": "인기 순위"
+    },
+    "settings_language": {
+      "select": "언어 선택",
+      "want_to_help": "Nightwave Plaza 번역을 돕고 싶으신가요?",
+      "crowdin_project": "저희 Crowdin 프로젝트에 참여해 주세요!",
+      "translation_author_name": "soizo",
+      "translation_author_link": "https://github.com/soizo/",
+      "translation_by": "번역 제공: {author}."
+    },
+    "song": {
+      "album": "앨범",
+      "artist": "아티스트",
+      "btn_play_preview": "미리 듣기",
+      "btn_stop": "정지 ({time})",
+      "song_title": "제목",
+      "title": "곡 정보",
+      "first_played": "최초 방송일"
+    },
+    "support": {
+      "title": "후원하기",
+      "thanks": "후원해 주셔서 감사합니다. 모든 후원금은 방송국 운영에 직접 사용됩니다.",
+      "description": "{nightwave_plaza}는 청취자들의 후원으로 운영되는 무료 비상업적 라디오 방송국입니다. 서버 운영과 유지 보수를 지원하시려면 아래 플랫폼 중 하나를 선택해 주세요.",
+      "select_platform": "후원 플랫폼 선택"
+    },
+    "user": {
+      "btn_logout": "로그오프",
+      "title": "내 프로필",
+      "registered": "{date} 가입",
+      "statistics": "통계",
+      "likes": "좋아요",
+      "favorites": "즐겨찾기",
+      "account": "계정"
+    },
+    "user_favorites": {
+      "select_all": "모두 선택",
+      "selected": "선택됨: {n}",
+      "remove": "제거",
+      "title": "내 즐겨찾기",
+      "list_empty": "목록이 비어 있습니다. 곡을 추가하려면 {icon} 버튼을 클릭하세요."
+    },
+    "user_login": {
+      "btn_register": "등록",
+      "btn_reset": "재설정",
+      "btn_sign_in": "로그온",
+      "remember_me": "로그온 정보 저장",
+      "title": "로그온",
+      "type_username": "Nightwave Plaza에 로그온하려면 사용자 이름과 암호를 입력하십시오.",
+      "btn_forgot_password": "암호를 잊으셨습니까?"
+    },
+    "news": {
+      "title": "새 소식",
+      "btn_next": "다음 >",
+      "btn_prev": "< 이전",
+      "show_on_new": "새 글이 올라오면 표시",
+      "counter": "{current} / {total}"
+    },
+    "user_password": {
+      "title": "암호 변경"
+    },
+    "user_register": {
+      "btn_register": "등록",
+      "please_fill": "필수 항목을 모두 입력하십시오.",
+      "success": "등록 완료",
+      "title": "사용자 등록",
+      "welcome": "{user}님, Nightwave Plaza에 오신 것을 환영합니다!",
+      "user_information": "사용자 정보"
+    },
+    "user_reset": {
+      "title": "암호 재설정",
+      "instruction": "암호 재설정 링크를 받으려면 전자 메일 주소를 입력하십시오."
+    },
+    "player_timer": {
+      "title": "취침 타이머",
+      "start": "타이머 시작",
+      "timer_set": "타이머가 시작됐습니다.",
+      "info": "다음 시간 후 재생 정지:",
+      "alert": "{minutes}분 후 재생이 정지됩니다.",
+      "stop": "타이머 취소",
+      "minutes_short": "분",
+      "stops_at": "{time}에 정지"
+    },
+    "user_profile_edit": {
+      "tab_profile": "프로필",
+      "current_password": "현재 암호",
+      "password_hint": "변경 사항을 저장하려면 암호를 입력하세요.",
+      "password_notice": "암호를 변경하면 다시 로그인해야 합니다.",
+      "delete_notice": "계정과 저장된 모든 데이터가 삭제됩니다. 이 작업은 취소할 수 없습니다.",
+      "settings_title": "사용자 설정"
+    },
+    "user_profile_delete": {
+      "title": "계정 삭제",
+      "understand": "확인했습니다. 계정을 삭제합니다.",
+      "warn1": "이 작업을 수행하면 Nightwave Plaza 계정이 영구적으로 삭제됩니다.",
+      "warn2": "— 계정이 즉시 삭제됩니다.",
+      "warn3": "— 모든 데이터가 영구적으로 사라집니다.",
+      "warn4": "— 계정을 복구할 수 없습니다.",
+      "warn5": "— 같은 사용자 이름과 전자 메일 주소를 사용할 수 있다면 다시 등록할 수 있습니다."
+    },
+    "user_favorites_export": {
+      "btn_export": "내보내기",
+      "title": "즐겨찾기 내보내기",
+      "success": "내보내기 완료! 파일을 다운로드할 수 있습니다.",
+      "btn_download": "다운로드"
+    },
+    "loading": {
+      "title": "Nightwave Plaza에 연결 중",
+      "status": "상태: 전화 거는 중..."
+    }
+  },
+  "buttons": {
+    "apply": "적용",
+    "cancel": "취소",
+    "ok": "확인",
+    "change": "변경",
+    "close": "닫기",
+    "save": "저장",
+    "retry": "다시 시도"
+  },
+  "errors": {
+    "error": "오류",
+    "user_fetch": "사용자 데이터를 가져오지 못했습니다.",
+    "server": "서버 내부 오류가 발생했습니다.",
+    "enter_user_pass": "사용자 이름과 암호를 입력하십시오.",
+    "fields": {
+      "email_email": "전자 메일 주소가 올바르지 않습니다.",
+      "email_required": "전자 메일 주소를 입력하십시오.",
+      "username_min": "사용자 이름이 너무 짧습니다.",
+      "username_max": "사용자 이름이 너무 깁니다.",
+      "password_match": "암호가 일치하지 않습니다.",
+      "email_unique": "이미 등록된 전자 메일 주소입니다.",
+      "username_required": "사용자 이름을 입력하십시오.",
+      "password_required": "암호를 입력하십시오.",
+      "current_password_invalid": "현재 암호가 올바르지 않습니다.",
+      "captcha_invalid": "보안 확인에 실패했습니다.",
+      "password_min": "암호가 너무 짧습니다.",
+      "current_password_required": "현재 암호를 입력하십시오.",
+      "username_unique": "이미 사용 중인 사용자 이름입니다.",
+      "username_alphadash": "사용자 이름에는 영문자, 숫자, 밑줄(_)만 사용할 수 있습니다.",
+      "delete_confirm_required": "계정 삭제를 확인하십시오."
+    },
+    "network_fail": "네트워크를 사용할 수 없습니다.",
+    "invalid_user_password": "사용자 이름 또는 암호가 올바르지 않습니다.",
+    "user_not_found": "사용자를 찾을 수 없습니다.",
+    "song_not_found": "곡을 찾을 수 없습니다.",
+    "please_sign": "이 기능을 사용하려면 Nightwave Plaza 계정으로 로그온하십시오.",
+    "reset_link_invalid": "암호 재설정 링크가 유효하지 않거나 만료되었습니다.",
+    "captcha_load": "보안 확인을 불러오지 못했습니다."
+  },
+  "fields": {
+    "current_password": "계속하려면 현재 암호를 입력하십시오",
+    "new_password": "새 암호",
+    "password": "암호",
+    "repeat_password": "암호 확인",
+    "username": "사용자 이름",
+    "email": "전자 메일",
+    "user_details": "사용자 정보",
+    "security_check": "보안 검사..."
+  },
+  "loading": "불러오는 중…",
+  "messages": {
+    "auth_success": "로그온했습니다.",
+    "nice": "ＮＩＣＥ",
+    "password_changed": "암호가 변경되었습니다!",
+    "reset_success": "암호 재설정 안내를 전자 메일로 보냈습니다.",
+    "success": "성공!",
+    "saved": "저장됨",
+    "reaction_tip": "이 곡에 좋아요를 눌렀어요! 좋아요 버튼을 한 번 더 누르면 즐겨찾기에 추가할 수 있어요. 한번 해 보세요!",
+    "profile_updated": "프로필이 수정되었습니다.",
+    "profile_deleted": "계정이 삭제되었습니다."
+  },
+  "pagination": {
+    "pages": "페이지: {n}",
+    "songs": "곡 수: {n}"
+  },
+  "name": "한국어"
+}

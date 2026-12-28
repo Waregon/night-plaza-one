@@ -1,0 +1,30 @@
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+.bsp/
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+AppConfig.xcconfig
+
+# Web dependencies & build outputs
+node_modules/
+plaza-web/dist/
+plaza-web/dist-mobile/
+plaza-web/www/
+yarn-error.log
+
+# iOS / xtool artifacts
+*.ipa
+*.dSYM.zip
+*.bak
+app-ios/xtool/.xtool-tmp/
+app-ios/NightwavePlaza/WebApp/assets/
+app-ios/NightwavePlaza/WebApp/index.html
+app-ios/build/
+DerivedData/
+xcuserdata/
+downloads/

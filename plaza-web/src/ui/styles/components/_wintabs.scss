@@ -1,0 +1,144 @@
+@import "../mixins";
+
+.win-tabs {
+  position: relative;
+  isolation: isolate;
+
+  > div:first-child {
+    display: flex;
+    align-items: flex-end;
+  }
+
+  .win-tabs__button {
+    height: 18px;
+    line-height: 14px;
+    margin: 2px 0 0 0;
+    padding: 2px 6px;
+    border-radius: 0;
+    position: relative;
+    z-index: 1;
+    background-color: transparent;
+    box-shadow: none;
+    background-image:
+      linear-gradient(var(--button-border-left), var(--button-border-left)),
+      linear-gradient(var(--button-border-left), var(--button-border-left)),
+      linear-gradient(var(--button-border-left), var(--button-border-left)),
+      linear-gradient(var(--button-shadow-light), var(--button-shadow-light)),
+      linear-gradient(var(--button-shadow-light), var(--button-shadow-light)),
+      linear-gradient(var(--button-border-right), var(--button-border-right)),
+      linear-gradient(var(--button-border-right), var(--button-border-right)),
+      linear-gradient(var(--button-shadow-dark), var(--button-shadow-dark)),
+      linear-gradient(var(--button-bg), var(--button-bg));
+    background-position:
+      calc(2 * var(--ui-px, 1px)) 0,
+      var(--ui-px, 1px) var(--ui-px, 1px),
+      0 calc(2 * var(--ui-px, 1px)),
+      calc(2 * var(--ui-px, 1px)) var(--ui-px, 1px),
+      var(--ui-px, 1px) calc(2 * var(--ui-px, 1px)),
+      right var(--ui-px, 1px) top var(--ui-px, 1px),
+      right 0 top calc(2 * var(--ui-px, 1px)),
+      right var(--ui-px, 1px) top calc(2 * var(--ui-px, 1px)),
+      calc(2 * var(--ui-px, 1px)) calc(2 * var(--ui-px, 1px));
+    background-size:
+      calc(100% - 4 * var(--ui-px, 1px)) var(--ui-px, 1px),
+      var(--ui-px, 1px) var(--ui-px, 1px),
+      var(--ui-px, 1px) calc(100% - 2 * var(--ui-px, 1px)),
+      calc(100% - 4 * var(--ui-px, 1px)) var(--ui-px, 1px),
+      var(--ui-px, 1px) calc(100% - 2 * var(--ui-px, 1px)),
+      var(--ui-px, 1px) var(--ui-px, 1px),
+      var(--ui-px, 1px) calc(100% - 2 * var(--ui-px, 1px)),
+      var(--ui-px, 1px) calc(100% - 2 * var(--ui-px, 1px)),
+      calc(100% - 4 * var(--ui-px, 1px)) calc(100% - 2 * var(--ui-px, 1px));
+    background-repeat: no-repeat;
+
+    &:active:enabled {
+      padding: 2px 6px;
+      box-shadow: none;
+    }
+
+    &:focus-visible {
+      outline: 1px dotted var(--color);
+      outline-offset: -4px;
+    }
+
+    &.is-active {
+      height: 22px;
+      margin-top: 0;
+      margin-bottom: calc(-2 * var(--ui-px, 1px));
+      padding: 2px 8px 4px 8px;
+      z-index: 3;
+
+      &:active:enabled {
+        padding: 2px 8px 4px 8px;
+      }
+    }
+
+    // overflow left and right tabs
+    &:not(:first-child):not(:last-child) {
+      &.is-active {
+        margin-left: calc(-2 * var(--ui-px, 1px));
+        margin-right: calc(-2 * var(--ui-px, 1px));
+      }
+    }
+
+    // overflow right tab
+    &:first-child {
+      &.is-active {
+        margin-right: calc(-2 * var(--ui-px, 1px));
+      }
+    }
+
+    // overflow left tab
+    &:last-child {
+      &.is-active {
+        margin-left: calc(-2 * var(--ui-px, 1px));
+      }
+    }
+  }
+
+  &__panels--equal {
+    display: grid;
+
+    > .win-tabs__pane {
+      grid-area: 1 / 1;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+
+      > .win-tabs__panel {
+        flex: 1 1 auto;
+        display: flex;
+        flex-direction: column;
+
+        > .win-tabs__body {
+          flex: 1 1 auto;
+          display: flex;
+          flex-direction: column;
+        }
+      }
+    }
+  }
+
+  &__pane--hidden {
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+
+    // Prevent descendants with explicit visibility or pointer-events (e.g. SimpleBar tracks) from leaking through
+    * {
+      visibility: hidden !important;
+      pointer-events: none !important;
+    }
+  }
+
+  &__panel {
+    @include d3-object;
+    padding: 1px;
+    position: relative;
+    z-index: 2;
+  }
+
+  &__body {
+    padding: var(--win-space-md);
+  }
+}

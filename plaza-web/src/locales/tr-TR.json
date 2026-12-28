@@ -1,0 +1,265 @@
+{
+  "start_menu": {
+    "about": "Hakkında",
+    "ratings": "Sıralamalar",
+    "play_history": "Dinleme geçmişi",
+    "support_us": "Destek ol",
+    "my_favorites": "Favorilerim",
+    "my_profile": "Profilim",
+    "settings": "Ayarlar"
+  },
+  "win": {
+    "artwork": {
+      "title": "Kapak görseli"
+    },
+    "settings": {
+      "tab_background": "Arka Plan",
+      "tab_appearance": "Görünüm",
+      "tab_audio": "Ses",
+      "tab_language": "Dil",
+      "btn_random": "Rastgele",
+      "bottom": "Alt",
+      "author": "Hazırlayan",
+      "appearance": "Görünüm ayarları",
+      "player": "Oynatıcı Ayarları",
+      "player_compact": "Kompakt mod",
+      "player_cover": "Kapak görselini göster",
+      "source": "Kaynak",
+      "taskbar": "Görev çubuğu",
+      "theme": "Tema",
+      "title": "Uygulama Ayarları",
+      "top": "Üst",
+      "audio_quality": "Ses Kalitesi",
+      "audio_quality_standard": "Standart",
+      "audio_quality_low": "Düşük (daha az bant genişliği)",
+      "audio_format": "Akış Biçimi",
+      "audio_format_hls": "HLS (önerilen)",
+      "audio_format_mp3": "MP3 (doğrudan akış)",
+      "audio_visualization": "Görselleştirme",
+      "audio_visualization_enable": "Görselleştirmeyi etkinleştir",
+      "audio_restart_note": "Ses değişiklikleri oynatma yeniden başlatıldıktan sonra geçerli olur.",
+      "bg_mode": "Mod",
+      "bg_mode_animation": "Animasyon",
+      "bg_mode_image": "Duvar Kağıdı",
+      "bg_mode_color": "Düz Renk",
+      "bg_display": "Görüntü",
+      "bg_display_tile": "Döşe",
+      "bg_display_stretch": "Uzat",
+      "let_us_know": "Bize bildirin!",
+      "quality_changed": "Ses kalitesi değişti. Lütfen oynatmayı yeniden başlatın."
+    },
+    "about": {
+      "btn_news": "Haberler",
+      "privacy_policy": "Gizlilik Politikası",
+      "tab_apps": "Uygulamalar",
+      "tab_credits": "Bilgilendirme",
+      "tab_streams": "Yayın akışları",
+      "playlists": "Oynatma Listesi",
+      "title": "Hakkında",
+      "version": "Versiyon",
+      "contact_info": "İletişim bilgileri",
+      "submissions": "Başvurular",
+      "mobile_apps": "Resmi Android ve iOS uygulamaları mevcuttur. Mobil cihazınızda dinlemek için şimdi indirin.",
+      "streams": "Yayın akışları",
+      "welcome": "Kesintisiz 7/24 çevrimiçi vaporwave ve future funk radyosuna Hoşgeldin.",
+      "submission_form": "Yayında çalınması için müzik göndermek ister misiniz? Lütfen bu formu kullanın:",
+      "credits": {
+        "created_by": "{nightwave_plaza} web sitesi ve uygulamalar {author} tarafından oluşturulur ve sürdürülür.",
+        "music_backgrounds": "Tüm müzikler ve arka planlar ilgili yazarlarına aittir.",
+        "content_by": "Müzik içeriği sanatçılar ve plak şirketleri tarafından sağlanmaktadır. Telif hakkı ile ilgili herhangi bir sorununuz varsa, lütfen {email} adresine e-posta gönderin."
+      }
+    },
+    "history": {
+      "showing_history": "Geçmiş görüntüleniyor: {from} - {to}",
+      "title": "Oynatma Geçmişi"
+    },
+    "player": {
+      "btn_stop": "Dur",
+      "listeners": "Dinleyiciler: {listeners}",
+      "user": "Oturum açan: {user}",
+      "volume": "Ses: {volume}%",
+      "volume_muted": "Ses: Sessiz",
+      "welcome": "Tekrar hoş geldin!",
+      "btn_play": "Oynat"
+    },
+    "ratings": {
+      "btn_monthly": "Aylık",
+      "btn_overtime": "Tüm Zamanlar",
+      "btn_weekly": "Haftalık",
+      "title": "Sıralamalar"
+    },
+    "settings_language": {
+      "select": "Dil Seçiniz",
+      "want_to_help": "Nightwave Plaza'nın çevirisine yardım etmek ister misiniz?",
+      "crowdin_project": "Crowdin projemize katılın!",
+      "translation_author_name": "turkish femboy",
+      "translation_author_link": "https://www.instagram.com/butcheristan/",
+      "translation_by": "Çeviri {author} tarafından yapılmıştır."
+    },
+    "song": {
+      "album": "Albüm",
+      "artist": "Sanatçı",
+      "btn_play_preview": "Önizlemeyi dinle",
+      "btn_stop": "Durdur ({time})",
+      "song_title": "Başlık",
+      "title": "Şarkı Bilgisi",
+      "first_played": "İlk yayın tarihi"
+    },
+    "support": {
+      "title": "Bize Destek Ol^^",
+      "thanks": "Bağışlarınız için teşekkür ederiz. Tüm katkılar doğrudan istasyonun finansmanına gitmektedir.",
+      "description": "{nightwave_plaza} dinleyiciler tarafından finanse edilen ücretsiz, ticari olmayan bir radyo istasyonudur. Sunucu barındırma ve bakım masraflarımızı karşılamak için lütfen aşağıdaki platformlardan birini seçin.",
+      "select_platform": "Platform Seçin"
+    },
+    "user": {
+      "btn_logout": "Çıkış Yap",
+      "title": "Profilim",
+      "registered": "{date} tarihinde kayıt oldu",
+      "statistics": "İstatistikler",
+      "likes": "Beğendiklerim",
+      "favorites": "Favorilerim",
+      "account": "Hesap"
+    },
+    "user_favorites": {
+      "select_all": "Tümünü seç",
+      "selected": "Seçili: {n}",
+      "remove": "Sil",
+      "title": "Favorilerim",
+      "list_empty": "Listeniz boş. Şarkı eklemek için {icon} butonuna tıklayınız."
+    },
+    "user_login": {
+      "btn_register": "Kayıt ol",
+      "btn_reset": "Sıfırla",
+      "btn_sign_in": "Giriş yap",
+      "remember_me": "Beni hatırla",
+      "title": "Giriş yap",
+      "type_username": "Nightwave Plaza da oturum açmak için kullanıcı adınızı ve şifrenizi girin.",
+      "btn_forgot_password": "Şifrenizi mi unuttunuz?"
+    },
+    "news": {
+      "title": "Haberler",
+      "btn_next": "Sonraki >",
+      "btn_prev": "< Önceki",
+      "show_on_new": "Yeni gönderiler geldiğinde göster",
+      "counter": "{current} / {total}"
+    },
+    "user_password": {
+      "title": "Şifremi değiştir"
+    },
+    "user_register": {
+      "btn_register": "Kayıt ol",
+      "please_fill": "Lütfen tüm gerekli alanları doldurunuz.",
+      "success": "Giriş başarılı",
+      "title": "Giriş ekranı",
+      "welcome": "Nightwave Plaza'ya hoş geldiniz, {user}!",
+      "user_information": "Kullanıcı bilgileri"
+    },
+    "user_reset": {
+      "title": "Şifremi sıfırla",
+      "instruction": "Şifre sıfırlama bağlantısı almak için e-posta adresinizi girin."
+    },
+    "player_timer": {
+      "title": "Uyku zamanlayıcısı",
+      "start": "Zamanlayıcıyı başlat ",
+      "timer_set": "Zamanlayıcı başladı.",
+      "info": "Oynatmayı şu süre sonra durdur:",
+      "alert": "Oynatma işlemi {minutes} dakika(lar) içinde duracaktır.",
+      "stop": "Zamanlayıcıyı Durdur",
+      "minutes_short": "dk",
+      "stops_at": "Durma: {time}"
+    },
+    "user_profile_edit": {
+      "tab_profile": "Profil",
+      "current_password": "Mevcut şifre",
+      "password_hint": "Değişiklikleri kaydetmek için şifrenizi girin.",
+      "password_notice": "Şifrenizi değiştirdikten sonra tekrar giriş yapmanız gerekecek.",
+      "delete_notice": "Hesabınız ve kayıtlı tüm verileriniz silinecek. Bu işlem geri alınamaz.",
+      "settings_title": "Kullanıcı Ayarları"
+    },
+    "user_profile_delete": {
+      "title": "Hesabımı Sil",
+      "understand": "Anladım, hesabımı silin.",
+      "warn1": "Bu işlem Nightwave Plaza hesabınızı tamamen silecektir.",
+      "warn2": "— Hesap hemen silinecektir.",
+      "warn3": "— Tüm verileriniz kalıcı olarak silinecektir.",
+      "warn4": "— Kurtarma mümkün değildir.",
+      "warn5": "— Aynı kullanıcı adı ve e-posta adresiyle (varsa) tekrar kayıt olabilirsiniz."
+    },
+    "user_favorites_export": {
+      "btn_export": "Dışa aktar",
+      "title": "Favorileri dışa aktar",
+      "success": "Dışa aktarma başarılı! Dosyanız indirilmeye hazır.",
+      "btn_download": "İndir"
+    },
+    "loading": {
+      "title": "Nightwave Plaza'ya bağlanılıyor",
+      "status": "Durum: Numara çevriliyor..."
+    }
+  },
+  "buttons": {
+    "apply": "Uygula",
+    "cancel": "İptal",
+    "ok": "Tamam",
+    "change": "Değiştir",
+    "close": "Kapat",
+    "save": "Kaydet",
+    "retry": "Yeniden dene"
+  },
+  "errors": {
+    "error": "Hata",
+    "user_fetch": "Kullanıcı verileri alınamadı.",
+    "server": "Dahili sunucu hatası.",
+    "enter_user_pass": "Lütfen bir kullanıcı adı ve şifre girin.",
+    "fields": {
+      "email_email": "Geçersiz e-posta adresi.",
+      "email_required": "E-posta gereklidir.",
+      "username_min": "Kullanıcı adı çok kısa.",
+      "username_max": "Kullanıcı adı çok uzun.",
+      "password_match": "Şifreler eşleşmiyor.",
+      "email_unique": "Bu e-postaya sahip kullanıcı zaten kayıtlı.",
+      "username_required": "Lütfen bir kullanıcı adı girin.",
+      "password_required": "Şifre gereklidir.",
+      "current_password_invalid": "Geçerli şifre yanlış.",
+      "captcha_invalid": "Geçersiz captcha yanıtı.",
+      "password_min": "Şifre çok kısa.",
+      "current_password_required": "Güncel şifre gereklidir.",
+      "username_unique": "Kullanıcı adı zaten alınmış.",
+      "username_alphadash": "Kullanıcı adı yalnızca harf, rakam ve alt çizgi içerebilir.",
+      "delete_confirm_required": "Hesap silme işlemini onaylamanız gerekir."
+    },
+    "network_fail": "Ağ kullanılamıyor.",
+    "invalid_user_password": "Geçersiz kullanıcı adı veya şifre.",
+    "user_not_found": "Kullanıcı bulunamadı.",
+    "song_not_found": "Şarkı bulunamadı.",
+    "please_sign": "Bu özelliğe erişmek için lütfen Nightwave Plaza hesabınızda oturum açın.",
+    "reset_link_invalid": "Parola sıfırlama bağlantısı geçersiz veya süresi dolmuş.",
+    "captcha_load": "Captcha yüklenemedi."
+  },
+  "fields": {
+    "current_password": "Devam etmek için lütfen mevcut şifrenizi girin",
+    "new_password": "Yeni Şifre",
+    "password": "Şifre",
+    "repeat_password": "Şifreyi Tekrarla",
+    "username": "Kullanıcı Adı",
+    "email": "E-posta",
+    "user_details": "Kullanıcı Detayları",
+    "security_check": "Güvenlik kontrolü..."
+  },
+  "loading": "Yükleniyor…",
+  "messages": {
+    "auth_success": "Başarıyla oturum açıldı.",
+    "nice": "N I C E",
+    "password_changed": "Şifre başarıyla güncellendi!",
+    "reset_success": "Şifre sıfırlama talimatları e-postanıza gönderilmiştir.",
+    "success": "Başarılı!",
+    "saved": "Kaydedildi",
+    "reaction_tip": "Şarkı beğenildi! Favorilere eklemek için beğen düğmesine bir kez daha basın. Deneyin!",
+    "profile_updated": "Profil güncellendi.",
+    "profile_deleted": "Hesabınız silindi."
+  },
+  "pagination": {
+    "pages": "Sayfalar: {n}",
+    "songs": "Şarkılar: {n}"
+  },
+  "name": "Türkçe"
+}

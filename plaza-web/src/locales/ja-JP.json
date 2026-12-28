@@ -1,0 +1,265 @@
+{
+  "start_menu": {
+    "about": "概要",
+    "ratings": "ランキング",
+    "play_history": "プレイ履歴",
+    "support_us": "支援",
+    "my_favorites": "お気に入り",
+    "my_profile": "プロフィール",
+    "settings": "設定"
+  },
+  "win": {
+    "artwork": {
+      "title": "カバー画像"
+    },
+    "settings": {
+      "tab_background": "背景",
+      "tab_appearance": "外観",
+      "tab_audio": "オーディオ",
+      "tab_language": "言語",
+      "btn_random": "ランダム",
+      "bottom": "下部",
+      "author": "作者",
+      "appearance": "外観の設定",
+      "player": "プレーヤーの設定",
+      "player_compact": "コンパクトモード",
+      "player_cover": "カバー画像を表示",
+      "source": "画像元",
+      "taskbar": "タスクバー",
+      "theme": "テーマ",
+      "title": "アプリケーションの設定",
+      "top": "上部",
+      "audio_quality": "音質",
+      "audio_quality_standard": "標準",
+      "audio_quality_low": "低音質 (通信量を削減)",
+      "audio_format": "ストリーム形式",
+      "audio_format_hls": "HLS (推奨)",
+      "audio_format_mp3": "MP3 (直接ストリーム)",
+      "audio_visualization": "視覚効果",
+      "audio_visualization_enable": "視覚効果を有効にする",
+      "audio_restart_note": "オーディオの変更は再生を再開した後に反映されます。",
+      "bg_mode": "モード",
+      "bg_mode_animation": "アニメーション",
+      "bg_mode_image": "壁紙",
+      "bg_mode_color": "単色",
+      "bg_display": "表示",
+      "bg_display_tile": "並べて表示",
+      "bg_display_stretch": "拡大して表示",
+      "let_us_know": "連絡する！",
+      "quality_changed": "オーディオ品質が変更されました。再生を再開してください。"
+    },
+    "about": {
+      "btn_news": "ニュース",
+      "privacy_policy": "プライバシーポリシー",
+      "tab_apps": "Apps",
+      "tab_credits": "クレジット",
+      "tab_streams": "ストリーム",
+      "playlists": "プレイリスト",
+      "title": "概要",
+      "version": "バージョン",
+      "contact_info": "連絡先情報",
+      "submissions": "楽曲募集",
+      "mobile_apps": "公式のAndroidおよびiOSアプリがご利用いただけます。今すぐダウンロードして、モバイル端末でお楽しみください。",
+      "streams": "ストリーム",
+      "welcome": "24時間利用可能なオンラインVaporwave・Future funkラジオへようこそ。",
+      "submission_form": "放送用の楽曲をご提供いただけますか？以下のフォームをご利用ください：",
+      "credits": {
+        "created_by": "{nightwave_plaza} ウェブサイトとアプリは、 {author} が作成、管理しています。",
+        "music_backgrounds": "すべての音楽と背景画像の権利は、それぞれの制作者に帰属します。",
+        "content_by": "音楽コンテンツはアーティストおよびレーベルから提供されています。著作権に関するお問い合わせは、 {email} までメールにてご連絡ください。"
+      }
+    },
+    "history": {
+      "showing_history": "履歴を表示しています: {from} — {to}",
+      "title": "履歴"
+    },
+    "player": {
+      "btn_stop": "停止",
+      "listeners": "リスナー数: {listeners}",
+      "user": "ユーザー名: {user}",
+      "volume": "音量: {volume} %",
+      "volume_muted": "音量: ミュート",
+      "welcome": "ようこそ",
+      "btn_play": "再生"
+    },
+    "ratings": {
+      "btn_monthly": "月間",
+      "btn_overtime": "全体",
+      "btn_weekly": "週間",
+      "title": "ランキング"
+    },
+    "settings_language": {
+      "select": "言語",
+      "want_to_help": "Nightwave Plazaの翻訳を手伝ってくれませんか？",
+      "crowdin_project": "Crowdinプロジェクトに参加しましょう！",
+      "translation_author_name": "Harve(はーべ)",
+      "translation_author_link": "https://x.com/Sample0315",
+      "translation_by": "訳: {author}。"
+    },
+    "song": {
+      "album": "アルバム",
+      "artist": "アーティスト",
+      "btn_play_preview": "試聴",
+      "btn_stop": "停止 ( {time} )",
+      "song_title": "タイトル",
+      "title": "楽曲情報",
+      "first_played": "初回放送日"
+    },
+    "support": {
+      "title": "支援",
+      "thanks": "寄付に感謝します。寄付はそのままNightwave Plaza運営の資金として活用されます。",
+      "description": "{nightwave_plaza} は、リスナーの皆様からの寄付によって運営されている無料の非営利ラジオ局です。サーバーのホスティングおよび維持管理を継続的に行うため、以下のプラットフォームからお選びください。",
+      "select_platform": "プラットフォームを選択"
+    },
+    "user": {
+      "btn_logout": "ログアウト",
+      "title": "プロフィール",
+      "registered": "{date} に登録",
+      "statistics": "統計",
+      "likes": "いいね",
+      "favorites": "お気に入り",
+      "account": "アカウント"
+    },
+    "user_favorites": {
+      "select_all": "すべて選択",
+      "selected": "選択中: {n}",
+      "remove": "削除",
+      "title": "お気に入り",
+      "list_empty": "リストは空です。 {icon} ボタンを押すと曲がこの一覧に追加されます。"
+    },
+    "user_login": {
+      "btn_register": "登録",
+      "btn_reset": "リセット",
+      "btn_sign_in": "ログイン",
+      "remember_me": "ログイン情報を記憶",
+      "title": "ログイン",
+      "type_username": "ユーザー名とパスワードを入力してください。",
+      "btn_forgot_password": "パスワードをお忘れですか?"
+    },
+    "news": {
+      "title": "ニュース",
+      "btn_next": "次へ >",
+      "btn_prev": "< 前へ",
+      "show_on_new": "新しい投稿があるときに表示",
+      "counter": "{current} / {total}"
+    },
+    "user_password": {
+      "title": "パスワードの変更"
+    },
+    "user_register": {
+      "btn_register": "登録",
+      "please_fill": "すべての必須項目を入力してください。",
+      "success": "登録完了",
+      "title": "登録",
+      "welcome": "ようこそ 、 {user} さん !",
+      "user_information": "ユーザー情報"
+    },
+    "user_reset": {
+      "title": "パスワードを再設定する",
+      "instruction": "メールアドレスを入力してください。パスワードをリセットするためのリンクが記載されたメールが送信されます。"
+    },
+    "player_timer": {
+      "title": "スリープタイマー",
+      "start": "開始",
+      "timer_set": "タイマーセット",
+      "info": "次の時間後に再生を停止:",
+      "alert": "{minutes} 分後、音楽は自動停止します。",
+      "stop": "停止",
+      "minutes_short": "分",
+      "stops_at": "{time} に停止"
+    },
+    "user_profile_edit": {
+      "tab_profile": "プロフィール",
+      "current_password": "現在のパスワード",
+      "password_hint": "変更を保存するには、パスワードを入力してください。",
+      "password_notice": "パスワードを変更すると、再度ログインが必要です。",
+      "delete_notice": "アカウントと保存済みのデータをすべて削除します。この操作は取り消せません。",
+      "settings_title": "ユーザー設定"
+    },
+    "user_profile_delete": {
+      "title": "アカウント削除",
+      "understand": "了解しました。アカウントを削除してください。",
+      "warn1": "この操作を行うと、Nightwave Plazaのアカウントが完全に削除されます。",
+      "warn2": "— アカウントは直ちに削除されます。",
+      "warn3": "— すべてのデータが永久に失われます。",
+      "warn4": "— アカウントの復元はできません。",
+      "warn5": "— 同じユーザー名とメールアドレス（利用可能な場合）で再度登録することができます。"
+    },
+    "user_favorites_export": {
+      "btn_export": "エクスポート",
+      "title": "エクスポート",
+      "success": "エクスポート完了！",
+      "btn_download": "ダウンロード"
+    },
+    "loading": {
+      "title": "Nightwave Plaza に接続中",
+      "status": "状態: ダイヤル中..."
+    }
+  },
+  "buttons": {
+    "apply": "適用",
+    "cancel": "キャンセル",
+    "ok": "OK",
+    "change": "変更",
+    "close": "閉じる",
+    "save": "保存",
+    "retry": "再試行"
+  },
+  "errors": {
+    "error": "エラー",
+    "user_fetch": "ユーザーデータを取得できません。",
+    "server": "内部サーバーエラー",
+    "enter_user_pass": "ユーザー名とパスワードを入力してください。",
+    "fields": {
+      "email_email": "メールアドレスが誤っています。",
+      "email_required": "メールアドレスを入力してください。",
+      "username_min": "ユーザー名が短すぎます。",
+      "username_max": "ユーザー名が長すぎます。",
+      "password_match": "パスワードが一致しません。",
+      "email_unique": "このメールアドレスはすでに使用されています。",
+      "username_required": "ユーザー名を入力してください。",
+      "password_required": "パスワードを入力してください。",
+      "current_password_invalid": "パスワードが間違っています。",
+      "captcha_invalid": "captcha認証に失敗しました。",
+      "password_min": "パスワードが短すぎます。",
+      "current_password_required": "現在のパスワードを入力してください。",
+      "username_unique": "このユーザー名はすでに使われています。",
+      "username_alphadash": "ユーザー名が不適切です。文字、数字、アンダースコアのみ有効です。",
+      "delete_confirm_required": "アカウントの削除を確認する必要があります。"
+    },
+    "network_fail": "ネットワークをご利用できません。",
+    "invalid_user_password": "ユーザー名とパスワードが一致しません。",
+    "user_not_found": "ユーザーが見つかりません。",
+    "song_not_found": "曲が見つかりません。",
+    "please_sign": "この機能を使うにはログインしてください。",
+    "reset_link_invalid": "パスワードのリセット期限を過ぎているか、無効なアドレスです。",
+    "captcha_load": "captchaを読み込めませんでした。"
+  },
+  "fields": {
+    "current_password": "現在のパスワード",
+    "new_password": "新しいパスワード",
+    "password": "パスワード",
+    "repeat_password": "パスワード（確認）",
+    "username": "ユーザー名",
+    "email": "メールアドレス",
+    "user_details": "ユーザーの詳細",
+    "security_check": "セキュリティチェック中..."
+  },
+  "loading": "読み込み中…",
+  "messages": {
+    "auth_success": "ログインしました。",
+    "nice": "ナ・イ・ス",
+    "password_changed": "パスワードが変更されました！",
+    "reset_success": "パスワード変更用のメールが入力したアドレスあてに送信されました。",
+    "success": "成功！",
+    "saved": "保存されました",
+    "reaction_tip": "この曲に「いいね！」しました。もう一度「いいね！」ボタンを押すと、お気に入りに追加できます。ぜひお試しください！",
+    "profile_updated": "プロフィールが更新されました。",
+    "profile_deleted": "アカウントが削除されました。"
+  },
+  "pagination": {
+    "pages": "ページ: {n}",
+    "songs": "曲: {n}"
+  },
+  "name": "日本語"
+}

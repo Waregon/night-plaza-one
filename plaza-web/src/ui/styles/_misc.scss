@@ -1,0 +1,47 @@
+@import "mixins";
+
+a {
+  color: var(--color-link);
+  text-decoration: underline;
+  cursor: pointer;
+  outline: 0;
+
+  &.link,
+  &:link,
+  &:hover,
+  &:active,
+  &:visited,
+  &:focus:not(:focus-visible) {
+    color: var(--color-link);
+    text-decoration: underline;
+    cursor: pointer;
+    outline: 0;
+  }
+
+  &:focus-visible {
+    outline: 1px dotted var(--color);
+  }
+
+  &.button {
+    color: inherit !important;
+  }
+
+  img {
+    cursor: pointer;
+  }
+}
+
+.simple-border {
+  @include d3-line(var(--forms-border-left), var(--forms-border-right));
+}
+
+.win-icon {
+  display: block;
+  flex-shrink: 0;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.win-pixelated {
+  @include pixelated;
+}

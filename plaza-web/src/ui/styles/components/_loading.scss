@@ -1,0 +1,55 @@
+@import '../mixins';
+
+.content-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+
+  @include d3-content;
+}
+
+.win-loading-bar {
+  position: relative;
+  width: 100%;
+  background-color: var(--button-bg);
+  overflow: hidden;
+
+  @include d3-line(var(--forms-border-left), var(--forms-border-right));
+
+  &__viewport {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    bottom: 2px;
+    left: 2px;
+    overflow: hidden;
+  }
+
+  &__lane {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+  }
+
+  &__runner {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    background-repeat: repeat-x;
+    animation-name: win-loading-bar-marquee;
+    animation-iteration-count: infinite;
+  }
+}
+
+@keyframes win-loading-bar-marquee {
+  0% {
+    left: 0;
+  }
+
+  100% {
+    left: 100%;
+  }
+}

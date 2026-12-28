@@ -1,0 +1,38 @@
+@import "../mixins";
+@import "../variables";
+
+input, textarea, .win-input {
+  @include d3-content;
+  color: inherit !important;
+  -webkit-user-select: text;
+  user-select: text;
+
+  height: 21px;
+  line-height: 15px;
+  padding: 3px 4px;
+  box-sizing: border-box;
+
+  &:focus {
+    outline: 0;
+  }
+
+  &:disabled {
+    color: var(--color-disabled) !important;
+    background-color: var(--button-bg);
+  }
+}
+
+.win-input {
+  &--block {
+    display: block;
+    width: 100%;
+  }
+
+  &--center {
+    text-align: center;
+  }
+
+  &--right {
+    text-align: right;
+  }
+}

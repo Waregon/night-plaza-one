@@ -1,0 +1,11 @@
+@import "../mixins";
+
+.text-field {
+  padding: 7px;
+  font-size: 11px;
+  line-height: 22px;
+  cursor: text;
+  min-height: 14px;
+  @include d3-line(var(--forms-border-left), var(--forms-border-right));
+  background-color: var(--button-bg);
+}

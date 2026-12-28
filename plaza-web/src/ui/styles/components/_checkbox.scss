@@ -1,0 +1,81 @@
+@import "../mixins";
+@import "../variables";
+
+.win-checkbox {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  margin-bottom: 0;
+  -webkit-user-select: none;
+  user-select: none;
+
+  input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    pointer-events: none;
+  }
+
+  .checkmark {
+    @include d3-content;
+    width: 13px;
+    height: 13px;
+    margin-right: var(--win-space-xs);
+    position: relative;
+    cursor: pointer;
+  }
+
+  input:checked + .checkmark::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-image: var(--checkbox-checkmark);
+    background-size: 7px 7px;
+    background-position: 3px 3px;
+    background-repeat: no-repeat;
+    cursor: pointer;
+  }
+
+  .label-text {
+    cursor: pointer;
+  }
+
+  &:not(.win-checkbox--disabled):active .checkmark {
+    background-color: var(--button-bg);
+  }
+
+  &--disabled {
+    cursor: default;
+
+    .checkmark {
+      background-color: var(--button-bg);
+      cursor: default;
+    }
+
+    .label-text {
+      color: var(--color-disabled);
+      text-shadow: 1px 1px 0 var(--color-disabled-shadow);
+      cursor: default;
+    }
+
+    input:checked + .checkmark::after {
+      opacity: 0.5;
+      cursor: default;
+    }
+  }
+
+  input:focus-visible[aria-label] + .checkmark,
+  input:focus-visible ~ .label-text:not(:empty) {
+    outline: 1px dotted var(--color);
+    outline-offset: 1px;
+  }
+}

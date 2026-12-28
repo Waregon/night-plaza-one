@@ -1,0 +1,11 @@
+services:
+  app:
+    build:
+      context: .
+      args:
+        VITE_API_URL: ${VITE_API_URL:-https://api.plaza.one}
+        VITE_REVERB_APP_ID: ${VITE_REVERB_APP_ID:?Set VITE_REVERB_APP_ID in .env}
+    image: ghcr.io/nightwaveplaza/plaza:web
+    ports:
+      - "8061:80"
+    restart: unless-stopped

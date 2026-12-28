@@ -1,0 +1,93 @@
+:root,
+div[data-theme] {
+  // text colors
+  --color: #000000;
+  --color-disabled: #808080;
+  --color-link: #0645ad;
+  --color-selected: #ffffff;
+
+  // base bg colors
+  --bg-selected: #000080;
+
+  --button-bg: #c0c0c0;
+  --button-border-left: #ffffff;
+  --button-border-right: #000000;
+  --button-border-active: #000000;
+  --button-shadow-light: #dfdfdf;
+  --button-shadow-dark: #808080;
+
+  // right, top, bottom, left
+  --button-shadow:
+          inset -1px 0px 0 0 #808080,
+          inset -1px 1px 0 0 #dfdfdf,
+          inset -1px -1px 0 0 #808080,
+          inset 0px 0px 0 1px #dfdfdf
+;
+  --button-active-shadow:
+          inset 0 0 0 1px #808080
+;
+
+  --window-border-left: #dfdfdf;
+  --window-border-right: #000000;
+  --window-shadow-light: #ffffff;
+  --window-shadow-dark: #808080;
+
+  // right, top, bottom, left
+  --window-shadow:
+          inset -1px 0px 0 0 #808080,
+          inset -1px 1px 0 0 #ffffff,
+          inset -1px -1px 0 0 #808080,
+          inset 0px 0px 0 1px #ffffff
+;
+
+  --window-header-color: #ffffff;
+  --window-header-color-inactive: #c0c0c0;
+  --window-header-gradient: linear-gradient(to right, #000080, #1084d0);
+  --window-header-gradient-inactive: linear-gradient(to right, #808080, #c0c0c0);
+  --window-header-button-max: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='10' viewBox='0 0 12 10'%3E%3Cpath fill='%23000' d='M1 0h9v2H1zM1 2h1v6H1zM9 2h1v6H9zM1 8h9v1H1z'/%3E%3C/svg%3E");
+  --window-header-button-min: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='10' viewBox='0 0 12 10'%3E%3Crect x='2' y='7' width='6' height='2' fill='%23000'/%3E%3C/svg%3E");
+  --window-header-button-close: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='10' viewBox='0 0 12 10'%3E%3Cpath fill='%23000' d='M2 1h1.8L6 3.4 8.2 1H10L6.9 4.5 10 8H8.2L6 5.6 3.8 8H2l3.1-3.5z'/%3E%3C/svg%3E");
+  --window-header-button-restore: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='10' viewBox='0 0 12 10'%3E%3Cpath fill='%23000' d='M4 0h6v2H4zM4 2h1v1H4zM9 2h1v4H9zM8 5h1v1H8zM2 3h6v2H2zM2 5h1v3H2zM7 5h1v3H7zM2 8h6v1H2z'/%3E%3C/svg%3E");
+  --color-disabled-shadow: var(--window-shadow-light);
+  --checkbox-checkmark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7' viewBox='0 0 7 7'%3E%3Cpath fill='%23000' d='M0 2.2L2.5 4.7 7 .2v2.1L2.5 6.8 0 4.3z'/%3E%3C/svg%3E");
+  --list-divider: #c8c8c8;
+  --artwork-placeholder-bg: #efe6eb;
+
+  --input-bg: #ffffff;
+  --tip-bg: #ffffff url('@ui/styles/icons/bg-dots-yellow.png');
+  --forms-border-left: #808080;
+  --forms-border-right: #ffffff;
+  --forms-shadow-dark: #000000;
+  --forms-shadow-light: #dfdfdf;
+  --forms-shadow:
+          inset -1px 0px 0 0 #dfdfdf,
+          inset -1px 1px 0 0 #000000,
+          inset -1px -1px 0 0 #dfdfdf,
+          inset 0px 0px 0 1px #000000;
+
+  --taskbar-font-color: #000000;
+  --taskbar-shadow-color: #ffffff;
+  --taskbar-btn-dots-bg: url('@ui/styles/icons/bg-dots-gray.png');
+  @supports (background-image: -webkit-image-set(url('data:,') 1x)) {
+    --taskbar-btn-dots-bg: -webkit-image-set(
+      url('@ui/styles/icons/bg-dots-gray.png') 1x,
+      url('@ui/styles/icons/bg-dots-gray@2x.png') 2x
+    );
+  }
+  @supports (background-image: image-set(url('data:,') 1x)) {
+    --taskbar-btn-dots-bg: image-set(
+      url('@ui/styles/icons/bg-dots-gray.png') 1x,
+      url('@ui/styles/icons/bg-dots-gray@2x.png') 2x
+    );
+  }
+  --taskbar-btn-shadow-dark: #808080;
+  --taskbar-btn-shadow-light: #dfdfdf;
+  --taskbar-btn-shadow:
+          inset -1px 0px 0 0 #dfdfdf,
+          inset -1px 1px 0 0 #808080,
+          inset -1px -1px 0 0 #dfdfdf,
+          inset 0px 0px 0 1px #808080
+;
+  --select-dropdown-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='4' viewBox='0 0 7 4'%3E%3Cpath fill='%23000' d='M0 0h7L3.5 4z'/%3E%3C/svg%3E");
+  --scrollbar-arrow-up: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='4' viewBox='0 0 7 4'%3E%3Cpath fill='%23000' d='M3.5 0L7 4H0z'/%3E%3C/svg%3E");
+}
